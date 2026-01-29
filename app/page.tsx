@@ -6,7 +6,7 @@ import { Input } from '@/components/ui/input';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Badge } from '@/components/ui/badge';
-import { Search, Sparkles, Mountain, Home, TreePine, Compass } from 'lucide-react';
+import { Search, Sparkles, Mountain, Home as HomeIcon, TreePine, Compass } from 'lucide-react';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 
 type BiomeData = {
@@ -194,7 +194,7 @@ export default function Home() {
                         Biomes
                       </TabsTrigger>
                       <TabsTrigger value="structures" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
-                        <Home className="w-4 h-4 mr-2" />
+                        <HomeIcon className="w-4 h-4 mr-2" />
                         Structures
                       </TabsTrigger>
                       <TabsTrigger value="features" className="data-[state=active]:bg-primary data-[state=active]:text-primary-foreground">
